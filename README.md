@@ -24,8 +24,8 @@ The program simulated real-world consulting scenarios where I applied **data ana
 ---
 
 ## 🛠️ Skills Demonstrated
-- **Tableau** – JSON ingestion, calculated fields, dashboards, interactive filters  
-- **Excel** – data cleaning, classification logic, HR/Forensic analytics  
+- **Tableau** – JSON ingestion, calculated fields, dashboards, interactive filters.  
+- **Excel** – data cleaning, classification logic, HR/Forensic analytics.  
 - **Data Visualization & KPI Design**  
 - **Problem-Solving in Consulting Contexts**
 
